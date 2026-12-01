@@ -1,15 +1,7 @@
-name: PR Auto Edit
-
-# Auto PR Release Title. When creating a Release or Hotfix, the PR title is automatically set.
-#
-# For new release (develop -> master PR) the title is set to `New Release <next-version> - <bump-type>`
-# with bump-type taken from the original title or from the change log commit message.
-# By default bump-type if not specified or found is set to minor.
-#
-# For hotfix (hotfix-* -> master PR) the title is set to `<next-version> - <original-title> - <bump-type>`
-#
-# Finally add a Label to the PR based on HEAD branch name. These labels are then used to categorize
-# the release notes.
+---
+# WARNING this file is managed by terraform and cannot be edited manually, see
+# tf/github/geoadmin/modules/github-workflows-semver/main.tf
+name: on-pr
 
 on:
   pull_request:
@@ -18,12 +10,9 @@ on:
       - reopened
       - synchronize
       - edited
-
-permissions:
-  contents: read
-  pull-requests: write
-  issues: write
+      - labeled
+      - unlabeled
 
 jobs:
-  pr-edit:
+  semver:
     uses: geoadmin/.github/.github/workflows/pr-auto-semver.yml@master
