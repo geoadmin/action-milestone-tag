@@ -109,13 +109,13 @@ npm install
 Make sure your changes follows the formatting and linting
 
 ```bash
-npm run format-check && npm run lint
+npm run format:check && npm run lint
 ```
 
-Build the TypeScript and package it for distribution
+Bundle the TypeScript and package it for distribution
 
 ```bash
-npm run build && npm run package
+npm run bundle && npm run package
 ```
 
 Run the tests :heavy_check_mark:
@@ -137,7 +137,7 @@ Actions are run from GitHub repos so we will checking the packed dist folder.
 
 1. First make sure the version in `package.json` match the next release version,
    if not update it.
-2. Then build the project, package it and push the changes as follow:
+2. Then bundle the project, package it and push the changes as follow:
 
    ```bash
    npm run all
