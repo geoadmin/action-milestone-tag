@@ -3,3 +3,5 @@
 dist/
 node_modules/
 coverage/
+# Managed by terraform, cannot be edited manually
+.github/release.yml
