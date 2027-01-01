@@ -60,7 +60,7 @@
     "jest": "^30.4.2",
     "make-coverage-badge": "^1.2.0",
     "prettier": "^3.10.1",
-    "rollup": "^4.68.9",
+    "rollup": "^5.0.0",
     "ts-jest": "^29.4.15",
     "ts-jest-resolver": "^2.0.1",
     "tslib": "^2.9.1",
